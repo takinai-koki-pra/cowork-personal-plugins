@@ -1,0 +1,15 @@
+{
+  "name": "screen-recorder",
+  "version": "1.0.0",
+  "description": "Records desktop with FFmpeg and auto-generates captions via Claude Vision",
+  "author": {
+    "name": "Koki Takinai"
+  },
+  "repository": "https://github.com/takinai-koki-pra/cowork-personal-plugins",
+  "license": "MIT",
+  "keywords": [
+    "ffmpeg",
+    "recording",
+    "caption"
+  ]
+}

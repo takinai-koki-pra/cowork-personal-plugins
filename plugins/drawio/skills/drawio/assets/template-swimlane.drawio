@@ -1,0 +1,53 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="swimlane" name="swimlane">
+    <mxGraphModel dx="1422" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="title" value="TITLE" style="text;html=1;fontSize=20;fontStyle=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="400" y="10" width="700" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="bg1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="130" y="60" width="1610" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lb1" value="Lane 1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fillColor=#E8E8E8;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="0" y="60" width="130" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="bg2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="130" y="160" width="1610" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lb2" value="Lane 2" style="rounded=0;whiteSpace=wrap;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fillColor=#E8E8E8;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="0" y="160" width="130" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="bg3" value="データ/&#xa;システム" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="130" y="260" width="1610" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lb3" value="データ/&#xa;システム" style="rounded=0;whiteSpace=wrap;html=1;fontSize=13;fontStyle=1;align=center;verticalAlign=middle;fillColor=#E8E8E8;strokeColor=#000000;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="0" y="260" width="130" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n1" value="Step 1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="170" y="83" width="130" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" value="Step 2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="170" y="183" width="130" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" value="DB登録" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=8;fillColor=#FFFFFF;strokeColor=#000000;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="170" y="285" width="100" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;strokeWidth=1;strokeColor=#000000;" edge="1" source="n1" target="n2" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=1;strokeWidth=1;strokeColor=#000000;" edge="1" source="n2" target="n3" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

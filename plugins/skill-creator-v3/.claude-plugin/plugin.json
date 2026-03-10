@@ -1,0 +1,15 @@
+{
+  "name": "skill-creator-v3",
+  "version": "1.0.0",
+  "description": "Creates, modifies, tests, and benchmarks Claude Code skills with automated evaluation",
+  "author": {
+    "name": "Koki Takinai"
+  },
+  "repository": "https://github.com/takinai-koki-pra/cowork-personal-plugins",
+  "license": "MIT",
+  "keywords": [
+    "skill",
+    "creator",
+    "eval"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "subcontractor-onboarding",
+  "version": "1.0.0",
+  "description": "Supports onboarding for new subcontractors — IT setup requests, billing guidance, checklists",
+  "author": {
+    "name": "Koki Takinai"
+  },
+  "repository": "https://github.com/takinai-koki-pra/cowork-personal-plugins",
+  "license": "MIT",
+  "keywords": [
+    "onboarding",
+    "hr",
+    "setup"
+  ]
+}

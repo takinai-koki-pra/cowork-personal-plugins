@@ -1,0 +1,15 @@
+{
+  "name": "outlook-calendar",
+  "version": "1.0.0",
+  "description": "Extracts calendar data from Outlook via COM automation (Windows only)",
+  "author": {
+    "name": "Koki Takinai"
+  },
+  "repository": "https://github.com/takinai-koki-pra/cowork-personal-plugins",
+  "license": "MIT",
+  "keywords": [
+    "outlook",
+    "calendar",
+    "com"
+  ]
+}

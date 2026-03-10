@@ -1,0 +1,15 @@
+{
+  "name": "slack-inbox-manager",
+  "version": "1.0.0",
+  "description": "Manages Slack mentions and DMs — analyzes, drafts replies, and sends after approval",
+  "author": {
+    "name": "Koki Takinai"
+  },
+  "repository": "https://github.com/takinai-koki-pra/cowork-personal-plugins",
+  "license": "MIT",
+  "keywords": [
+    "slack",
+    "inbox",
+    "automation"
+  ]
+}

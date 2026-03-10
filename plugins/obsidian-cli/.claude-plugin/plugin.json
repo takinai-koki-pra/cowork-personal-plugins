@@ -1,0 +1,15 @@
+{
+  "name": "obsidian-cli",
+  "version": "1.0.0",
+  "description": "Interacts with Obsidian vaults via CLI — read, create, search notes, plugin dev, and more",
+  "author": {
+    "name": "Koki Takinai"
+  },
+  "repository": "https://github.com/takinai-koki-pra/cowork-personal-plugins",
+  "license": "MIT",
+  "keywords": [
+    "obsidian",
+    "cli",
+    "notes"
+  ]
+}

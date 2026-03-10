@@ -1,0 +1,15 @@
+{
+  "name": "dads-design-review",
+  "version": "1.0.0",
+  "description": "Reviews Web app CSS/HTML against Japan Digital Agency Design System (DADS) principles",
+  "author": {
+    "name": "Koki Takinai"
+  },
+  "repository": "https://github.com/takinai-koki-pra/cowork-personal-plugins",
+  "license": "MIT",
+  "keywords": [
+    "design-review",
+    "accessibility",
+    "dads"
+  ]
+}

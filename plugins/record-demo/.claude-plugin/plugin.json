@@ -1,0 +1,15 @@
+{
+  "name": "record-demo",
+  "version": "1.0.0",
+  "description": "Auto-operates demo apps via Playwright while recording video with scenario-based captions",
+  "author": {
+    "name": "Koki Takinai"
+  },
+  "repository": "https://github.com/takinai-koki-pra/cowork-personal-plugins",
+  "license": "MIT",
+  "keywords": [
+    "playwright",
+    "demo",
+    "recording"
+  ]
+}

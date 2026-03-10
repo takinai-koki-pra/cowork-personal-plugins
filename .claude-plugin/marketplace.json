@@ -1,0 +1,175 @@
+{
+  "name": "cowork-personal-plugins",
+  "owner": {
+    "name": "Koki Takinai",
+    "email": "takinai-koki-pra@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Personal Claude Code plugins — productivity skills for Outlook, Evidence.dev, PowerPoint, Slack, and more",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "ai-news-report",
+      "source": "./plugins/ai-news-report",
+      "description": "Searches the web for AI-related news and generates a categorized markdown report",
+      "category": "research",
+      "tags": ["ai", "news", "report"]
+    },
+    {
+      "name": "dads-design-review",
+      "source": "./plugins/dads-design-review",
+      "description": "Reviews Web app CSS/HTML against Japan Digital Agency Design System (DADS) principles",
+      "category": "design",
+      "tags": ["design-review", "accessibility", "dads"]
+    },
+    {
+      "name": "defuddle",
+      "source": "./plugins/defuddle",
+      "description": "Extracts clean markdown from web pages using Defuddle CLI, removing clutter to save tokens",
+      "category": "utility",
+      "tags": ["web", "markdown", "extraction"]
+    },
+    {
+      "name": "drawio",
+      "source": "./plugins/drawio",
+      "description": "Generates flow diagrams, swimlane diagrams, and system architecture diagrams via draw.io MCP",
+      "category": "diagram",
+      "tags": ["draw.io", "diagram", "flowchart"]
+    },
+    {
+      "name": "list-skills",
+      "source": "./plugins/list-skills",
+      "description": "Displays all available Claude Code skills grouped by category",
+      "category": "utility",
+      "tags": ["skills", "discovery"]
+    },
+    {
+      "name": "review-pr",
+      "source": "./plugins/review-pr",
+      "description": "Performs code review on GitHub pull requests",
+      "category": "development",
+      "tags": ["code-review", "github", "pr"]
+    },
+    {
+      "name": "skill-creator-v3",
+      "source": "./plugins/skill-creator-v3",
+      "description": "Creates, modifies, tests, and benchmarks Claude Code skills with automated evaluation",
+      "category": "development",
+      "tags": ["skill", "creator", "eval"]
+    },
+    {
+      "name": "skill-finder",
+      "source": "./plugins/skill-finder",
+      "description": "Searches for existing Claude Code skills and MCP servers by domain or task",
+      "category": "discovery",
+      "tags": ["skill", "search", "mcp"]
+    },
+    {
+      "name": "slack-inbox-manager",
+      "source": "./plugins/slack-inbox-manager",
+      "description": "Manages Slack mentions and DMs — analyzes, drafts replies, and sends after approval",
+      "category": "communication",
+      "tags": ["slack", "inbox", "automation"]
+    },
+    {
+      "name": "subcontractor-onboarding",
+      "source": "./plugins/subcontractor-onboarding",
+      "description": "Supports onboarding for new subcontractors — IT setup requests, billing guidance, checklists",
+      "category": "operations",
+      "tags": ["onboarding", "hr", "setup"]
+    },
+    {
+      "name": "slide-refiner",
+      "source": "./plugins/slide-refiner",
+      "description": "Reads slide images with Claude Vision and proposes context-aware text revisions",
+      "category": "presentation",
+      "tags": ["slides", "vision", "pptx"]
+    },
+    {
+      "name": "obsidian-cli",
+      "source": "./plugins/obsidian-cli",
+      "description": "Interacts with Obsidian vaults via CLI — read, create, search notes, plugin dev, and more",
+      "category": "knowledge",
+      "tags": ["obsidian", "cli", "notes"]
+    },
+    {
+      "name": "outlook-calendar",
+      "source": "./plugins/outlook-calendar",
+      "description": "Extracts calendar data from Outlook via COM automation (Windows only)",
+      "category": "outlook",
+      "tags": ["outlook", "calendar", "com"]
+    },
+    {
+      "name": "screen-recorder",
+      "source": "./plugins/screen-recorder",
+      "description": "Records desktop with FFmpeg and auto-generates captions via Claude Vision",
+      "category": "recording",
+      "tags": ["ffmpeg", "recording", "caption"]
+    },
+    {
+      "name": "record-demo",
+      "source": "./plugins/record-demo",
+      "description": "Auto-operates demo apps via Playwright while recording video with scenario-based captions",
+      "category": "recording",
+      "tags": ["playwright", "demo", "recording"]
+    },
+    {
+      "name": "outlook-mail-setup",
+      "source": "./plugins/outlook-mail-setup",
+      "description": "Initial Outlook mail setup — analyzes history and generates classification rules",
+      "category": "outlook",
+      "tags": ["outlook", "email", "setup"]
+    },
+    {
+      "name": "evidence-deployer",
+      "source": "./plugins/evidence-deployer",
+      "description": "Deploys Evidence.dev BI dashboards to GCP Cloud Run or Cloudflare Pages with auth",
+      "category": "bi",
+      "tags": ["evidence", "deploy", "gcp", "cloudflare"]
+    },
+    {
+      "name": "pptx-confidential-checker",
+      "source": "./plugins/pptx-confidential-checker",
+      "description": "Scans PPTX slides via Claude Vision to detect confidential information",
+      "category": "security",
+      "tags": ["pptx", "confidential", "vision"]
+    },
+    {
+      "name": "slide-factory",
+      "source": "./plugins/slide-factory",
+      "description": "Creates complete PPTX-generating skills from reference PowerPoint slides",
+      "category": "presentation",
+      "tags": ["pptx", "generator", "skill"]
+    },
+    {
+      "name": "slide-schedule",
+      "source": "./plugins/slide-schedule",
+      "description": "Generates branded PowerPoint schedule slides (Gantt charts) from YAML config",
+      "category": "presentation",
+      "tags": ["pptx", "gantt", "schedule"]
+    },
+    {
+      "name": "outlook-free-slot-finder",
+      "source": "./plugins/outlook-free-slot-finder",
+      "description": "Searches Outlook calendar for free time slots and creates meeting draft invitations",
+      "category": "outlook",
+      "tags": ["outlook", "scheduling", "meeting"]
+    },
+    {
+      "name": "evidence-dashboard",
+      "source": "./plugins/evidence-dashboard",
+      "description": "Creates and manages Evidence.dev BI dashboards with Markdown + SQL",
+      "category": "bi",
+      "tags": ["evidence", "dashboard", "sql"]
+    },
+    {
+      "name": "outlook-mail-manager",
+      "source": "./plugins/outlook-mail-manager",
+      "description": "Manages Outlook inbox — drafts replies, archives, supports Inbox Zero workflow",
+      "category": "outlook",
+      "tags": ["outlook", "email", "inbox-zero"]
+    }
+  ]
+}

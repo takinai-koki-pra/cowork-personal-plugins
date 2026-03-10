@@ -1,0 +1,16 @@
+{
+  "name": "evidence-deployer",
+  "version": "1.0.0",
+  "description": "Deploys Evidence.dev BI dashboards to GCP Cloud Run or Cloudflare Pages with auth",
+  "author": {
+    "name": "Koki Takinai"
+  },
+  "repository": "https://github.com/takinai-koki-pra/cowork-personal-plugins",
+  "license": "MIT",
+  "keywords": [
+    "evidence",
+    "deploy",
+    "gcp",
+    "cloudflare"
+  ]
+}

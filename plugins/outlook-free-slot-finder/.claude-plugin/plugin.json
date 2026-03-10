@@ -1,0 +1,15 @@
+{
+  "name": "outlook-free-slot-finder",
+  "version": "1.0.0",
+  "description": "Searches Outlook calendar for free time slots and creates meeting draft invitations",
+  "author": {
+    "name": "Koki Takinai"
+  },
+  "repository": "https://github.com/takinai-koki-pra/cowork-personal-plugins",
+  "license": "MIT",
+  "keywords": [
+    "outlook",
+    "scheduling",
+    "meeting"
+  ]
+}

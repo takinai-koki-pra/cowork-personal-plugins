@@ -1,0 +1,15 @@
+{
+  "name": "slide-refiner",
+  "version": "1.0.0",
+  "description": "Reads slide images with Claude Vision and proposes context-aware text revisions",
+  "author": {
+    "name": "Koki Takinai"
+  },
+  "repository": "https://github.com/takinai-koki-pra/cowork-personal-plugins",
+  "license": "MIT",
+  "keywords": [
+    "slides",
+    "vision",
+    "pptx"
+  ]
+}

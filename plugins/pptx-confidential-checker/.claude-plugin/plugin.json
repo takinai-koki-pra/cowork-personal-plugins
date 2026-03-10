@@ -1,0 +1,15 @@
+{
+  "name": "pptx-confidential-checker",
+  "version": "1.0.0",
+  "description": "Scans PPTX slides via Claude Vision to detect confidential information",
+  "author": {
+    "name": "Koki Takinai"
+  },
+  "repository": "https://github.com/takinai-koki-pra/cowork-personal-plugins",
+  "license": "MIT",
+  "keywords": [
+    "pptx",
+    "confidential",
+    "vision"
+  ]
+}

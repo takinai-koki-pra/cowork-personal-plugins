@@ -1,0 +1,15 @@
+{
+  "name": "slide-factory",
+  "version": "1.0.0",
+  "description": "Creates complete PPTX-generating skills from reference PowerPoint slides",
+  "author": {
+    "name": "Koki Takinai"
+  },
+  "repository": "https://github.com/takinai-koki-pra/cowork-personal-plugins",
+  "license": "MIT",
+  "keywords": [
+    "pptx",
+    "generator",
+    "skill"
+  ]
+}

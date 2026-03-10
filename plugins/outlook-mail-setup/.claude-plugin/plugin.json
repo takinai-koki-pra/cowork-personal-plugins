@@ -1,0 +1,15 @@
+{
+  "name": "outlook-mail-setup",
+  "version": "1.0.0",
+  "description": "Initial Outlook mail setup — analyzes history and generates classification rules",
+  "author": {
+    "name": "Koki Takinai"
+  },
+  "repository": "https://github.com/takinai-koki-pra/cowork-personal-plugins",
+  "license": "MIT",
+  "keywords": [
+    "outlook",
+    "email",
+    "setup"
+  ]
+}

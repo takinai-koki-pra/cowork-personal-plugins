@@ -1,0 +1,15 @@
+{
+  "name": "drawio",
+  "version": "1.0.0",
+  "description": "Generates flow diagrams, swimlane diagrams, and system architecture diagrams via draw.io MCP",
+  "author": {
+    "name": "Koki Takinai"
+  },
+  "repository": "https://github.com/takinai-koki-pra/cowork-personal-plugins",
+  "license": "MIT",
+  "keywords": [
+    "draw.io",
+    "diagram",
+    "flowchart"
+  ]
+}

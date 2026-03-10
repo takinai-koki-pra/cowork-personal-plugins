@@ -1,0 +1,15 @@
+{
+  "name": "outlook-mail-manager",
+  "version": "1.0.0",
+  "description": "Manages Outlook inbox — drafts replies, archives, supports Inbox Zero workflow",
+  "author": {
+    "name": "Koki Takinai"
+  },
+  "repository": "https://github.com/takinai-koki-pra/cowork-personal-plugins",
+  "license": "MIT",
+  "keywords": [
+    "outlook",
+    "email",
+    "inbox-zero"
+  ]
+}

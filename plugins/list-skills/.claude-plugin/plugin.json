@@ -1,0 +1,14 @@
+{
+  "name": "list-skills",
+  "version": "1.0.0",
+  "description": "Displays all available Claude Code skills grouped by category",
+  "author": {
+    "name": "Koki Takinai"
+  },
+  "repository": "https://github.com/takinai-koki-pra/cowork-personal-plugins",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "discovery"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "defuddle",
+  "version": "1.0.0",
+  "description": "Extracts clean markdown from web pages using Defuddle CLI, removing clutter to save tokens",
+  "author": {
+    "name": "Koki Takinai"
+  },
+  "repository": "https://github.com/takinai-koki-pra/cowork-personal-plugins",
+  "license": "MIT",
+  "keywords": [
+    "web",
+    "markdown",
+    "extraction"
+  ]
+}
